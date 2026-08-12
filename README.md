@@ -4,8 +4,8 @@
 
 *Systematically building from fundamentals to cutting-edge AI — one production project per day.*
 
-![Last Updated](https://img.shields.io/badge/Last_Updated-August_11,_2026-blue)
-![Projects](https://img.shields.io/badge/Projects_Built-5-green)
+![Last Updated](https://img.shields.io/badge/Last_Updated-August_12,_2026-blue)
+![Projects](https://img.shields.io/badge/Projects_Built-6-green)
 ![Week](https://img.shields.io/badge/Week-1-orange)
 
 </div>
@@ -14,13 +14,13 @@
 
 ## 📊 Curriculum Progress
 
-**Overall:** `[░░░░░░░░░░░░░░░░░░░░]` **1%** (1/140 projects)
+**Overall:** `[░░░░░░░░░░░░░░░░░░░░]` **1%** (2/140 projects)
 
-**Current:** `Linear Regression & Regression Analysis` — Level **2/7**
+**Current:** `Linear Regression & Regression Analysis` — Level **3/7**
 
 | Status | Topic | Progress | Done |
 |--------|-------|----------|------|
-| 🔄 | Linear Regression & Regression Analysis | `[█░░░░░░░░░]` **14%** | 1/7 |
+| 🔄 | Linear Regression & Regression Analysis | `[███░░░░░░░]` **29%** | 2/7 |
 | ⬜ | Statistics & Probability | `[░░░░░░░░░░]` **0%** | 0/7 |
 | ⬜ | Advanced Statistics & Inference | `[░░░░░░░░░░]` **0%** | 0/7 |
 | ⬜ | Linear Algebra for ML | `[░░░░░░░░░░]` **0%** | 0/7 |
@@ -39,13 +39,13 @@
 
 | Project | Date |
 |---------|------|
+| [rental-price-predictor](https://github.com/MohitDataSciFi/rental-price-predictor) | 20260812 |
 | [manual-linear-regression-from-scratch](https://github.com/MohitDataSciFi/manual-linear-regression-from-scratch) | 20260811 |
 | [web-scraper-template](https://github.com/MohitDataSciFi/web-scraper-template) | 20260810 |
 | [api-data-fetcher](https://github.com/MohitDataSciFi/api-data-fetcher) | 20260810 |
 | [data-quality-dashboard](https://github.com/MohitDataSciFi/data-quality-dashboard) | 20260809 |
-| [eda-report-generator](https://github.com/MohitDataSciFi/eda-report-generator) | 20260808 |
 
-[→ View all 5 projects on GitHub](https://github.com/MohitDataSciFi?tab=repositories)
+[→ View all 6 projects on GitHub](https://github.com/MohitDataSciFi?tab=repositories)
 
 ---
 
@@ -61,5 +61,5 @@
 ---
 
 <div align="center">
-<sub>Auto-updated by <a href="https://github.com/MohitDataSciFi/auto-projects-controller">auto-projects-controller</a> · August 11, 2026</sub>
+<sub>Auto-updated by <a href="https://github.com/MohitDataSciFi/auto-projects-controller">auto-projects-controller</a> · August 12, 2026</sub>
 </div>
